@@ -28,7 +28,7 @@ Each tabs corresponding to a module. By default six generic views are available:
 ## Module connection
 ### Provided modules
 Defaults modules can be connected by declaring them in the **url** with the `panel` parameter. To connecte more of one module you must separated them by `+`.  
-**e.g.** `panel = line + bar`.
+**e.g.** `panel = line+bar`.
 
 The `xxx.title` parameter (‘**xxx**’ corresponds to the name of the module declared in panel) is mandatory and indicates the name to display for the module tab.
 
